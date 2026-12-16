@@ -50,6 +50,7 @@ The natural sequel to awesome-free-llm-apis - same promise ("free, no card"), wi
 | [regex101](https://regex101.com/) | Test regex with live explanations |
 | [jwt.io](https://jwt.io/) | Decode and inspect JSON Web Tokens |
 | [crontab.guru](https://crontab.guru/) | Explain cron schedules in plain English |
+| [NoctHost cloud-init user-data generator](https://nocthost.com/tools/cloud-init-generator) | Generate first-boot YAML for Ubuntu or Debian with an SSH key, a sudo user and optional updates |
 | [JSON Crack](https://jsoncrack.com/) | Visualise JSON as interactive graphs |
 | [BestJSON](https://bestjson.com/) | Format, validate, repair, compare and query JSON locally in the browser |
 | [MicroTools](https://tools.splitlight.ai) | 18+ free developer utilities that run in the browser, no sign-up |
