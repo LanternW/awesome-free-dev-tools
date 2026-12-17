@@ -2,9 +2,9 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-free-dev-tools/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-56-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-58-orange.svg)]()
 
-> Free dev tools: 56 free developer tools for API testing, everyday utilities, code playgrounds, databases and infrastructure - no credit card required. For developers who want useful tools without a paywall; every entry is verified before listing, one line per entry.
+> Free dev tools: 58 free developer tools for API testing, everyday utilities, code playgrounds, databases and infrastructure - no credit card required. For developers who want useful tools without a paywall; every entry is verified before listing, one line per entry.
 
 ## Why This List - Free Developer Tools With No Credit Card
 The natural sequel to awesome-free-llm-apis - same promise ("free, no card"), wider topic, and none of the rate-limit checking that made the first list heavy.
@@ -72,6 +72,8 @@ The natural sequel to awesome-free-llm-apis - same promise ("free, no card"), wi
 | [elefcode](https://elefcode.com) | 157 free developer utilities that run entirely in your browser - JSON, JWT, regex, hashing and more, no account and nothing uploaded |
 | [ty](https://github.com/astral-sh/ty) | Extremely fast MIT Python type checker and language server from Astral, 1.0 released 1 Dec 2026 |
 | [Rex](https://www.superlogical.com/rex/download) | Free terminal and multiplexer from the Ghostty team that keeps sessions alive across machines for people and coding agents, no account and no telemetry | |
+|[Skillland](https://skillland.io)|Free directory and validator that scores agent skills for Claude Code, Codex and Cursor, no sign-up|
+|[4Dev](https://4dev.net)|Free converters and 100+ dev tools in the browser, no sign-up|
 
 ## Code Playgrounds
 
