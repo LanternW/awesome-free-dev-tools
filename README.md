@@ -61,6 +61,7 @@ The natural sequel to awesome-free-llm-apis - same promise ("free, no card"), wi
 | [Ceshousu Dev & Contrast Tools](https://ceshousu.com/en/collections/developer-typing-and-coding-drills/) | Free browser-based code typing speed benchmark, mechanical keyboard chatter check, and WCAG 2.2 color contrast tester |
 | [OpenDesigner](https://opendesigner.dev/) | Design token engine for AI assistants, free and open source 
 | [Offline GIF Editor](https://offlinegifeditor.com/) | Client-side browser GIF, WebP, APNG, and sprite-sheet workbench with zero uploads and Discord/Slack auto-fit compression |
+| [SpokesX Video Embed & Lite Facade Generator](https://www.spokesx.com/tools/video-embed-facade-cwv-generator) | Generate zero-dependency HTML5 video, click-to-play Lite Facade, React/JSX, Next.js and Tailwind CSS embed snippets with Core Web Vitals payload simulation and WCAG 2.2 AA focus checks in the browser - no sign-up, nothing uploaded |
 | [ZAR](https://github.com/brmmm3/zar-rs) | Rust archive format and tools with parallel Zstandard compression, commit-based history, deduplication and encryption |
 | [Weavon](https://weavon.org) | Fast drop-in Pandoc replacement for document conversion with PDF output |
 | [Daymoon](https://daymoon.ch/) | Check what ChatGPT, Claude and Cursor cannot read in your docs |
