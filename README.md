@@ -51,6 +51,7 @@ The natural sequel to awesome-free-llm-apis - same promise ("free, no card"), wi
 | [jwt.io](https://jwt.io/) | Decode and inspect JSON Web Tokens |
 | [crontab.guru](https://crontab.guru/) | Explain cron schedules in plain English |
 | [NoctHost cloud-init user-data generator](https://nocthost.com/tools/cloud-init-generator) | Generate first-boot YAML for Ubuntu or Debian with an SSH key, a sudo user and optional updates |
+| [SpokesX Video Chapters & Open Graph Card Generator](https://www.spokesx.com/tools/video-chapters-og-social-card-generator) | Generate and validate HTML Open Graph og:video and X twitter:card meta tags, YouTube 00:00 chapter timestamps and title truncation in the browser - no sign-up, nothing uploaded |
 | [JSON Crack](https://jsoncrack.com/) | Visualise JSON as interactive graphs |
 | [BestJSON](https://bestjson.com/) | Format, validate, repair, compare and query JSON locally in the browser |
 | [MicroTools](https://tools.splitlight.ai) | 18+ free developer utilities that run in the browser, no sign-up |
