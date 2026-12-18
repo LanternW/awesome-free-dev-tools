@@ -2,9 +2,9 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-free-dev-tools/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-60-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-62-orange.svg)]()
 
-> Free dev tools: 60 free developer tools for API testing, everyday utilities, code playgrounds, databases and infrastructure - no credit card required. For developers who want useful tools without a paywall; every entry is verified before listing, one line per entry.
+> Free dev tools: 62 free developer tools for API testing, everyday utilities, code playgrounds, databases and infrastructure - no credit card required. For developers who want useful tools without a paywall; every entry is verified before listing, one line per entry.
 
 ## Why This List - Free Developer Tools With No Credit Card
 The natural sequel to awesome-free-llm-apis - same promise ("free, no card"), wider topic, and none of the rate-limit checking that made the first list heavy.
@@ -76,6 +76,8 @@ The natural sequel to awesome-free-llm-apis - same promise ("free, no card"), wi
 | [Rex](https://www.superlogical.com/rex/download) | Free terminal and multiplexer from the Ghostty team that keeps sessions alive across machines for people and coding agents, no account and no telemetry | |
 |[Skillland](https://skillland.io)|Free directory and validator that scores agent skills for Claude Code, Codex and Cursor, no sign-up|
 |[4Dev](https://4dev.net)|Free converters and 100+ dev tools in the browser, no sign-up|
+| [Cody's Dev Tools](https://devtools.codystools.online/) | Free offline desktop app with 29 dev tools - formatters, converters, encoders and generators, no account |
+| [Toolbench](https://toolbench.online/) | 75 free browser dev tools for JSON, encoding, hashing and conversion, no account, nothing uploaded |
 
 ## Code Playgrounds
 
