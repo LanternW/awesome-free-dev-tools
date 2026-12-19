@@ -39,6 +39,7 @@ The natural sequel to awesome-free-llm-apis - same promise ("free, no card"), wi
 | [Fencer Intel](https://intel.fencer.dev/) | Free vulnerability feed and lockfile or SBOM checker flagged with CISA KEV and EPSS - no account or API key needed |
 | [WebSocket Tester](https://tools.scoreroute.com/tools/websocket-tester/) | Test and debug WebSocket connections in the browser with live frames, auto-reconnect and heartbeats, no signup |
 | [dl.new](https://dl.new) | Coding-agent router with a flat weekly token budget, free tier with 10M DeepSeek tokens a week and no card needed |
+| [Health Vietnam MCP](https://github.com/healthvietnam/healthvietnam.com) | Zero-auth Streamable HTTP Remote MCP server (`https://healthvietnam.com/mcp`), 37 stateless clinical and nutrition calculator APIs, and 5 SKILL.md agent skills; free, no signup, CC-BY-4.0 |
 
 ## Everyday Utilities
 | Tool | What it does |
