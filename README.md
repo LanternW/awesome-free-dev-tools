@@ -2,9 +2,9 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-free-dev-tools/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-64-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-65-orange.svg)]()
 
-> Free dev tools: 64 free developer tools for API testing, everyday utilities, code playgrounds, databases and infrastructure - no credit card required. For developers who want useful tools without a paywall; every entry is verified before listing, one line per entry.
+> Free dev tools: 65 free developer tools for API testing, everyday utilities, code playgrounds, databases and infrastructure - no credit card required. For developers who want useful tools without a paywall; every entry is verified before listing, one line per entry.
 
 ## Why This List - Free Developer Tools With No Credit Card
 The natural sequel to awesome-free-llm-apis - same promise ("free, no card"), wider topic, and none of the rate-limit checking that made the first list heavy.
@@ -80,6 +80,7 @@ The natural sequel to awesome-free-llm-apis - same promise ("free, no card"), wi
 | [Cody's Dev Tools](https://devtools.codystools.online/) | Free offline desktop app with 29 dev tools - formatters, converters, encoders and generators, no account |
 | [Toolbench](https://toolbench.online/) | 75 free browser dev tools for JSON, encoding, hashing and conversion, no account, nothing uploaded |
 | [ToolsDock JSON Formatter](https://toolsdock.online/en/tools/json-formatter-validator) | Format and validate JSON in the browser, no account |
+| [Freebuff](https://freebuff.com) | Free unlimited AI coding agent on desktop, terminal and browser, no credit card or API key |
 
 ## Code Playgrounds
 
