@@ -79,6 +79,7 @@ The natural sequel to awesome-free-llm-apis - same promise ("free, no card"), wi
 |[4Dev](https://4dev.net)|Free converters and 100+ dev tools in the browser, no sign-up|
 | [Cody's Dev Tools](https://devtools.codystools.online/) | Free offline desktop app with 29 dev tools - formatters, converters, encoders and generators, no account |
 | [Toolbench](https://toolbench.online/) | 75 free browser dev tools for JSON, encoding, hashing and conversion, no account, nothing uploaded |
+| [ToolsDock JSON Formatter](https://toolsdock.online/en/tools/json-formatter-validator) | Format and validate JSON in the browser, no account |
 
 ## Code Playgrounds
 
