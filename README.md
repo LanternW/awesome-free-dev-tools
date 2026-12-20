@@ -2,9 +2,9 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-free-dev-tools/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-65-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-68-orange.svg)]()
 
-> Free dev tools: 65 free developer tools for API testing, everyday utilities, code playgrounds, databases and infrastructure - no credit card required. For developers who want useful tools without a paywall; every entry is verified before listing, one line per entry.
+> Free dev tools: 68 free developer tools for API testing, everyday utilities, code playgrounds, databases and infrastructure - no credit card required. For developers who want useful tools without a paywall; every entry is verified before listing, one line per entry.
 
 ## Why This List - Free Developer Tools With No Credit Card
 The natural sequel to awesome-free-llm-apis - same promise ("free, no card"), wider topic, and none of the rate-limit checking that made the first list heavy.
@@ -81,6 +81,8 @@ The natural sequel to awesome-free-llm-apis - same promise ("free, no card"), wi
 | [Toolbench](https://toolbench.online/) | 75 free browser dev tools for JSON, encoding, hashing and conversion, no account, nothing uploaded |
 | [ToolsDock JSON Formatter](https://toolsdock.online/en/tools/json-formatter-validator) | Format and validate JSON in the browser, no account |
 | [Freebuff](https://freebuff.com) | Free unlimited AI coding agent on desktop, terminal and browser, no credit card or API key |
+| [EveryTool.One](https://everytool.one) | 10,606 free browser tools across 12 categories including 2,840 developer tools, no sign-up, no daily limit, nothing uploaded, works offline |
+| [Toolstack](https://tools.wordtk.com) | 111 free bilingual browser tools for JSON, encoding, text, images and PDF, no sign-up, nothing uploaded |
 
 ## Code Playgrounds
 
@@ -90,6 +92,7 @@ The natural sequel to awesome-free-llm-apis - same promise ("free, no card"), wi
 | [JSFiddle](https://jsfiddle.net/) | Test and share code snippets quickly |
 | [StackBlitz](https://stackblitz.com/) | Full IDE running in browser |
 | [Can I Use](https://caniuse.com/) | Browser support tables for web features |
+| [HTML Code Viewer](https://htmlcodeviewer.org) | Free HTML sandbox with live preview, console and error list, paste code or open a file, no account and no ads |
 
 ## Databases and Infra
 | Tool | What it does |
