@@ -2,17 +2,17 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-free-dev-tools/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-70-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-73-orange.svg)]()
 
-> Free dev tools: 70 free developer tools for API testing, everyday utilities, code playgrounds, databases and infrastructure - no credit card required. For developers who want useful tools without a paywall; every entry is verified before listing, one line per entry.
+> Free dev tools: 73 free developer tools for API testing, everyday utilities, code playgrounds, databases and infrastructure - no credit card required. For developers who want useful tools without a paywall; every entry is verified before listing, one line per entry.
 
 ## Why This List - Free Developer Tools With No Credit Card
 The natural sequel to awesome-free-llm-apis - same promise ("free, no card"), wider topic, and none of the rate-limit checking that made the first list heavy.
 
 ## Contents
 - [API and Testing](#api-and-testing) (41)
-- [Everyday Utilities](#everyday-utilities) (41)
-- [Code Playgrounds](#code-playgrounds) (5)
+- [Everyday Utilities](#everyday-utilities) (43)
+- [Code Playgrounds](#code-playgrounds) (6)
 - [Databases and Infra](#databases-and-infra) (5)
 - [Related Lists](#related-lists)
 - [Contributing](#contributing)
@@ -85,8 +85,11 @@ The natural sequel to awesome-free-llm-apis - same promise ("free, no card"), wi
 | [Toolstack](https://tools.wordtk.com) | 111 free bilingual browser tools for JSON, encoding, text, images and PDF, no sign-up, nothing uploaded |
 | [IAP Screenshot Check](https://iapscreenshot.com/) | Client-side App Store IAP review screenshot dimension validator — zero upload, no signup, free |
 | [Tools360Pro PDF to Excel Converter](https://tools360pro.com/tools/pdf-to-excel.html) | Convert PDF tables to a real .xlsx file in the browser, with a preview editor to fix cells, free, no sign-up |
+| [DevToolBox](https://zapbits.xyz/tools/) | 374 free browser developer tools for JSON, encoding, crypto, SQL, regex and more, no sign-up, data stays in the browser | |
+| [DevLune](https://devlune.is-a.si) | 32 free browser developer tools for JSON, encoding, regex, JWT and hashes, no account, nothing uploaded, open source (MIT) |
 
 ## Code Playgrounds
+
 
 | Tool | What it does |
 | --- | --- |
@@ -94,7 +97,8 @@ The natural sequel to awesome-free-llm-apis - same promise ("free, no card"), wi
 | [JSFiddle](https://jsfiddle.net/) | Test and share code snippets quickly |
 | [StackBlitz](https://stackblitz.com/) | Full IDE running in browser |
 | [Can I Use](https://caniuse.com/) | Browser support tables for web features |
-| [HTML Code Viewer](https://htmlcodeviewer.org) | Free HTML sandbox with live preview, console and error list, paste code or open a file, no account and no ads |
+| [HTML Code Viewer](https://htmlcodeviewer.org) | Free HTML sandbox with live preview, console and error list, paste code or open a file, no account and no ads | |
+| [TechWebCode](https://www.techwebcode.in) | 17 free browser developer utilities plus a code playground running Python, Go, SQLite and JS/TS in the browser, no sign-up, all client-side |
 
 ## Databases and Infra
 | Tool | What it does |
