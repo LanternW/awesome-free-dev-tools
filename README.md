@@ -10,10 +10,10 @@
 The natural sequel to awesome-free-llm-apis - same promise ("free, no card"), wider topic, and none of the rate-limit checking that made the first list heavy.
 
 ## Contents
-- [API and Testing](#api-and-testing)
-- [Everyday Utilities](#everyday-utilities)
-- [Code Playgrounds](#code-playgrounds)
-- [Databases and Infra](#databases-and-infra)
+- [API and Testing](#api-and-testing) (19)
+- [Everyday Utilities](#everyday-utilities) (40)
+- [Code Playgrounds](#code-playgrounds) (5)
+- [Databases and Infra](#databases-and-infra) (5)
 - [Related Lists](#related-lists)
 - [Contributing](#contributing)
 - [License](#license)
@@ -33,8 +33,8 @@ The natural sequel to awesome-free-llm-apis - same promise ("free, no card"), wi
 | [Phanera](https://www.phanera.com) | AI personas usability test your live website in real browsers and return prioritised fixes - free plan / MIT open source |
 | [SIGSHIP](https://sigship.dev/) | Go/no-go launch check for AI-built apps, 17 checks, no account needed |    
 | [Kunavo API Error Diagnoser](https://kunavo.com/tools/api-error-diagnoser) | Inspect JSON, SDK, curl and SSE error output to distinguish authentication, quota, rate-limit and stream failures; free, no account or API requests |
-| [arewepostquantum.com](https://arewepostquantum.com/) | Check whether a domain negotiates post-quantum TLS, with a free MCP server and JSON API
-| [PandaProbe](https://pandaprobe.com) | open-source platform that traces, evaluates and monitors AI agents so they make fewer mistakes. | |
+| [arewepostquantum.com](https://arewepostquantum.com/) | Check whether a domain negotiates post-quantum TLS, with a free MCP server and JSON API |
+| [PandaProbe](https://pandaprobe.com) | open-source platform that traces, evaluates and monitors AI agents so they make fewer mistakes. |
 | [Callhome](https://callhome.dev) | Free webhook and callback capture for coding agents over MCP - public HTTP, HTTPS and DNS endpoints with mock responses, no signup or API key. |
 | [Fencer Intel](https://intel.fencer.dev/) | Free vulnerability feed and lockfile or SBOM checker flagged with CISA KEV and EPSS - no account or API key needed |
 | [WebSocket Tester](https://tools.scoreroute.com/tools/websocket-tester/) | Test and debug WebSocket connections in the browser with live frames, auto-reconnect and heartbeats, no signup |
@@ -60,7 +60,7 @@ The natural sequel to awesome-free-llm-apis - same promise ("free, no card"), wi
 | [Postmaster of Puppets](https://postmasterofpuppets.com/) | Check if anyone can send email as your domain from its MX, SPF, DKIM and DMARC records |
 | [SimDrop](https://rxliuli.com/project/sim-drop/) | Puts every running iOS simulator in the Finder sidebar so you can drag files in and out - free and open source |
 | [Ceshousu Dev & Contrast Tools](https://ceshousu.com/en/collections/developer-typing-and-coding-drills/) | Free browser-based code typing speed benchmark, mechanical keyboard chatter check, and WCAG 2.2 color contrast tester |
-| [OpenDesigner](https://opendesigner.dev/) | Design token engine for AI assistants, free and open source 
+| [OpenDesigner](https://opendesigner.dev/) | Design token engine for AI assistants, free and open source |
 | [Offline GIF Editor](https://offlinegifeditor.com/) | Client-side browser GIF, WebP, APNG, and sprite-sheet workbench with zero uploads and Discord/Slack auto-fit compression |
 | [SpokesX Video Embed & Lite Facade Generator](https://www.spokesx.com/tools/video-embed-facade-cwv-generator) | Generate zero-dependency HTML5 video, click-to-play Lite Facade, React/JSX, Next.js and Tailwind CSS embed snippets with Core Web Vitals payload simulation and WCAG 2.2 AA focus checks in the browser - no sign-up, nothing uploaded |
 | [ZAR](https://github.com/brmmm3/zar-rs) | Rust archive format and tools with parallel Zstandard compression, commit-based history, deduplication and encryption |
@@ -75,8 +75,8 @@ The natural sequel to awesome-free-llm-apis - same promise ("free, no card"), wi
 | [elefcode](https://elefcode.com) | 157 free developer utilities that run entirely in your browser - JSON, JWT, regex, hashing and more, no account and nothing uploaded |
 | [ty](https://github.com/astral-sh/ty) | Extremely fast MIT Python type checker and language server from Astral, 1.0 released 1 Dec 2026 |
 | [Rex](https://www.superlogical.com/rex/download) | Free terminal and multiplexer from the Ghostty team that keeps sessions alive across machines for people and coding agents, no account and no telemetry | |
-|[Skillland](https://skillland.io)|Free directory and validator that scores agent skills for Claude Code, Codex and Cursor, no sign-up|
-|[4Dev](https://4dev.net)|Free converters and 100+ dev tools in the browser, no sign-up|
+| [Skillland](https://skillland.io) | Free directory and validator that scores agent skills for Claude Code, Codex and Cursor, no sign-up |
+| [4Dev](https://4dev.net) | Free converters and 100+ dev tools in the browser, no sign-up |
 | [Cody's Dev Tools](https://devtools.codystools.online/) | Free offline desktop app with 29 dev tools - formatters, converters, encoders and generators, no account |
 | [Toolbench](https://toolbench.online/) | 75 free browser dev tools for JSON, encoding, hashing and conversion, no account, nothing uploaded |
 | [ToolsDock JSON Formatter](https://toolsdock.online/en/tools/json-formatter-validator) | Format and validate JSON in the browser, no account |
