@@ -83,6 +83,7 @@ The natural sequel to awesome-free-llm-apis - same promise ("free, no card"), wi
 | [Freebuff](https://freebuff.com) | Free unlimited AI coding agent on desktop, terminal and browser, no credit card or API key |
 | [EveryTool.One](https://everytool.one) | 10,606 free browser tools across 12 categories including 2,840 developer tools, no sign-up, no daily limit, nothing uploaded, works offline |
 | [Toolstack](https://tools.wordtk.com) | 111 free bilingual browser tools for JSON, encoding, text, images and PDF, no sign-up, nothing uploaded |
+| [IAP Screenshot Check](https://iapscreenshot.com/) | Client-side App Store IAP review screenshot dimension validator — zero upload, no signup, free |
 
 ## Code Playgrounds
 
